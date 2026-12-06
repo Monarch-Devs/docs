@@ -1,0 +1,35 @@
+---
+title: server
+icon: fa6-solid:hard-drive
+---
+
+## Exports
+
+### GetPlayerData
+
+Used to get the data of a user
+
+```lua title="Example"
+local data = exports.mnr_discordapi:GetPlayerData(src)
+```
+
+### GetPlayersData
+
+Used to get the data of multiple selected users
+
+```lua title="Example"
+local filter = {}
+for _, src in ipairs(GetPlayers()) do
+    filter[#filter + 1] = tonumber(src)
+end
+
+local data = exports.mnr_discordapi:GetPlayersData(filter)
+```
+
+### GetAllData
+
+Used to get the data of all users
+
+```lua title="Example"
+local data = exports.mnr_discordapi:GetAllData()
+```

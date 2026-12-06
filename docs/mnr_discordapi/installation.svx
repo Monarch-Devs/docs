@@ -1,0 +1,36 @@
+---
+title: Installation
+icon: fa6-solid:download
+---
+
+<script>
+    import { Steps, Step } from '$lib/svx-components';
+</script>
+
+<Steps>
+
+<Step title="Download">
+Download the resource (main or release) from our GitHub.
+</Step>
+
+<Step title="Extract">
+Extract the `.zip` file into your server resources folder.
+</Step>
+
+<Step title="Resource Name">
+Make sure the resource name is `mnr_discordapi` to make it work properly.
+</Step>
+
+<Step title="Server Convar">
+Create a Discord bot token and add `set mnr:discord_token <token>` with your bot token.
+</Step>
+
+<Step title="Dependencies">
+
+```ini title="server.cfg"
+ensure mnr_discordapi
+```
+
+</Step>
+
+</Steps>

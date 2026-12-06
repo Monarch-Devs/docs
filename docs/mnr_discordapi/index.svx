@@ -1,0 +1,37 @@
+---
+title: Monarch Discord API
+description: API resource used to get the Discord informations about the users inside the FiveM server
+icon: fa6-brands:discord
+---
+
+<script>
+    import { ResourceCard, Callout } from '$lib/svx-components';
+</script>
+
+<ResourceCard resource="mnr_discordapi" />
+
+Monarch Discord API is a resource used to get the Discord informations about the users inside the FiveM server
+
+## Features
+- Registers the users joining the FiveM server in a queue
+- Gets the Discord informations about the user (Discord ID, username, name and avatar URL)
+- Makes data available through exports
+
+## Performance
+
+| **SITUATION**  | **CPU msec** | **Time** | **CPU (inclusive)** | **Memory**  | **Streaming** |
+| -------------- | ------------ | -------- | ------------------- | ----------- | ------------- |
+| Average        | 0.00 ms      | 0.00%    | 0.00 ms             |     ???     | -             |
+| Max            | 0.00 ms      | 0.00%    | 0.00 ms             |     ???     | -             |
+
+<Callout type="note" title="Note">
+
+These values ​​are purely indicative, performance tested with:
+
+- **CPU:** AMD Ryzen 5 5600X
+- **MOBO:** Asus Rog Strix B550 E-Gaming
+- **RAM:** Crucial Ballistix 2x8GB CL16 3600MHz
+- **SSD:** Samsung 970 EVO+ 1TB
+- **VGA:** Sapphire AMD RX6600XT Nitro+
+
+</Callout>
