@@ -28,6 +28,7 @@ Create a Discord bot token and add `set mnr:discord_token <token>` with your bot
 <Step title="Dependencies">
 
 ```ini title="server.cfg"
+ensure ox_lib
 ensure mnr_discordapi
 ```
 

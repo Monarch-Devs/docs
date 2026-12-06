@@ -1,0 +1,41 @@
+---
+title: Monarch Admin Menu
+description: Manage users, admins and permissions easily
+icon: fa6-solid:user-shield
+---
+
+<script>
+    import { Callout } from '$lib/svx-components';
+</script>
+
+Have you ever wished you could grant your team members granular permissions without also giving them access to potentially dangerous admin privileges? With our admin menu you can!
+
+## Features
+We have implemented the following features:
+- **Group System with Order:** manage your admin hierarchy through groups and order levels (lower order numbers have higher authority). This prevents lower-ranking team members from performing actions on or revoking permissions/actions from higher-ranking admins.
+- **Duty System:** Displays the admin’s code above their head to nearby players whenever they go on duty. Going on duty is mandatory to use admin features. This is also useful for identifying which admin is handling specific situations in RP recordings and player clips.
+- **Duty Bypass System:** if the previous feature feels inconvenient for higher-ranking staff members, we’ve also implemented a permission that allows them to perform admin actions even while off duty.
+- **Admin Tools (Player IDs, Noclip, Freecam, Spectate & Godmode):** A complete set of tools that allows admins to identify players through their IDs and in-game names, monitor player activities, move around undetected, spectate players without being physically present, and protect themselves from player attacks.
+- **Ban, Warn, Kick & Revoke:** Easily perform moderation actions on players, all while respecting the admin hierarchy and order system. You cannot ban admins with a higher rank than yours.
+- **Messages Center (Announcements, Direct Messages & Tickets):** A centralized communication hub where admins can send server announcements and private messages to players. Players can access the Messages Center to catch up on announcements they may have missed, read private messages from admins, and create support tickets to report any server-related issues. Admins can easily claim, reassign, close, or delete tickets, keeping all conversations organized in an intuitive, chat-based interface that makes communication between players and staff seamless and efficient.
+
+## Performance
+
+| **SITUATION**  | **CPU msec** | **Time** | **CPU (inclusive)** | **Memory**  | **Streaming** |
+| -------------- | ------------ | -------- | ------------------- | ----------- | ------------- |
+| Idle           | 0.00 ms      | 0.52%    | 0.00 ms             | ~ 550 KiB+  | -             |
+| Freecam        | 0.04 ms      | 12.92%   | 0.04 ms             | -           | -             |
+| Noclip         | 0.09 ms      | 28.50%   | 0.09 ms             | -           | -             |
+| Max            | 0.09 ms      | 28.50%   | 0.09 ms             | ~ 899 KiB+  | -             |
+
+<Callout type="note" title="Note">
+
+These values ​​are purely indicative, performance tested with:
+
+- **CPU:** AMD Ryzen 5 5600X
+- **MOBO:** Asus Rog Strix B550 E-Gaming
+- **RAM:** Crucial Ballistix 2x8GB CL16 3600MHz
+- **SSD:** Samsung 970 EVO+ 1TB
+- **VGA:** Sapphire AMD RX6600XT Nitro+
+
+</Callout>

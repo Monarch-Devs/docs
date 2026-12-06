@@ -1,0 +1,35 @@
+---
+title: Configuration
+icon: fa6-solid:gear
+---
+
+## Locales
+Since we have our own locale system for UIs we have to set a convar for that with the language used
+
+```ini title="server.cfg"
+setr mnr:locale 'en'
+```
+
+## UI Colors
+The colors of our admin menu can be changed setting the convars in server.cfg, in this way we ensure that fits with your personal tastes and the UI of the server
+
+```ini title="server.cfg"
+setr mnr:color_theme '#7d12ff'
+setr mnr:color_text '#eaeaea'
+setr mnr:color_component '#121212cc'
+setr mnr:color_background '#121212'
+```
+
+## Server Console Commands
+Is possible also to allow all admins with related permissions to use commands like ban, warn, kick, revoke from server console, you have to set the following convar:
+
+```ini title="server.cfg"
+set mnr_adminmenu:allow_console true
+```
+
+## First Admin (master account)
+On the first start is necessary to set the first admin with full permissions that will be able to create the groups and add new admins, THIS IS THE ACCOUNT OF THE OWNER OF THE SERVER, set it like this:
+
+```ini title="server.cfg"
+set mnr_adminmenu:master_account <SERVER_OWNER_LICENSE2_PLACEHOLDER>
+```

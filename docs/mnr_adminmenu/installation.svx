@@ -1,0 +1,34 @@
+---
+title: Installation
+icon: fa6-solid:download
+---
+
+<script>
+    import { Steps, Step } from '$lib/svx-components';
+</script>
+
+<Steps>
+
+<Step title="Download">
+Download the resource from [Portal](https://portal.cfx.re/assets/granted-assets).
+</Step>
+
+<Step title="Extract">
+Extract the `mnr_adminmenu.pack.zip` file into your server resources folder.
+</Step>
+
+<Step title="Resource Name">
+Make sure the resource name is `mnr_adminmenu` to make it work properly.
+</Step>
+
+<Step title="Dependencies">
+
+```ini title="server.cfg"
+ensure ox_lib
+ensure mnr_discordapi
+ensure mnr_adminmenu
+```
+
+</Step>
+
+</Steps>
